@@ -179,7 +179,50 @@ Before-Last-Day/
 └── README.md
 
 ```
+## Screenshots
 
+### Main Menu
+
+<p align="center">
+  <img src="docs/screenshots/main-menu.png" width="80%" alt="Main Menu">
+</p>
+
+### Gameplay
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Level 01</b>
+    </td>
+    <td align="center">
+      <b>Level 02</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/screenshots/level-01.png" width="100%" alt="Level 01">
+    </td>
+    <td>
+      <img src="docs/screenshots/level-02.png" width="100%" alt="Level 02">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Level 03</b>
+    </td>
+    <td align="center">
+      <b>Game Over</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/screenshots/level-03.png" width="100%" alt="Level 03">
+    </td>
+    <td>
+      <img src="docs/screenshots/game-over.png" width="100%" alt="Game Over">
+    </td>
+  </tr>
+</table>
 
 
 \## Installation
